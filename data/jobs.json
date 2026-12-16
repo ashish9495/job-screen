@@ -1,8 +1,35 @@
 {
-  "generatedAt": null,
+  "generatedAt": "2026-12-16T22:03:47.114Z",
   "windowDays": 2,
-  "boardsRead": 0,
-  "postingsRead": 0,
-  "boardStatus": {},
-  "jobs": []
+  "boardsRead": 7,
+  "postingsRead": 11,
+  "boardStatus": {
+    "Pico": "failed — HTTP 404",
+    "Addepar": "failed — HTTP 404",
+    "Red Hat": "0 returned",
+    "Brookfield": "0 returned",
+    "Cubic": "0 returned",
+    "Evolent": "0 returned",
+    "METRO GSC": "1 returned",
+    "Springer Nature": "0 returned",
+    "Veradigm": "10 returned"
+  },
+  "jobs": [
+    {
+      "company": "METRO GSC",
+      "title": "ATS & HR Systems Support Specialist",
+      "location": "Pune, Maharashtra, in",
+      "posted": "2026-12-15T09:11:51.636Z",
+      "url": "https://jobs.smartrecruiters.com/METROMAKRO/744000167110449",
+      "source": "smartrecruiters",
+      "verdict": "check",
+      "minYears": null,
+      "night": [],
+      "day": [],
+      "warn": [
+        "No experience line found — band unverified, confirm before applying",
+        "Mentions a German language requirement"
+      ]
+    }
+  ]
 }
