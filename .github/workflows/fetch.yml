@@ -1,0 +1,43 @@
+name: Fetch jobs
+
+# 09:30 and 19:30 IST, which is 04:00 and 14:00 UTC — just after each of the
+# two Indian posting waves (roughly 09:00–12:00 and 18:00–21:00 IST).
+on:
+  schedule:
+    - cron: "0 4 * * *"
+    - cron: "0 14 * * *"
+  workflow_dispatch:
+    inputs:
+      days:
+        description: "How many days back to include"
+        required: false
+        default: "2"
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Poll employer career boards
+        run: node scripts/fetch-jobs.mjs --days ${{ github.event.inputs.days || 2 }} --verbose
+
+      - name: Commit if the results changed
+        run: |
+          git config user.name  "job-screen bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git diff --quiet -- data/jobs.json; then
+            echo "No change in data/jobs.json — nothing to commit."
+            exit 0
+          fi
+          COUNT=$(node -e "import('node:fs').then(fs=>console.log(JSON.parse(fs.readFileSync('./data/jobs.json','utf8')).jobs.length))")
+          git add data/jobs.json
+          git commit -m "data: ${COUNT} role(s) in band after $(TZ=Asia/Kolkata date '+%d %b %H:%M') IST sweep"
+          git push

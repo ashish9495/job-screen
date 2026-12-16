@@ -1,0 +1,19 @@
+{
+  "name": "job-screen",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Early-career IT and fresher job screener for Pune and Hyderabad",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "fetch": "node scripts/fetch-jobs.mjs",
+    "fetch:today": "node scripts/fetch-jobs.mjs --days 1 --verbose"
+  },
+  "dependencies": {
+    "next": "^16.5.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}
