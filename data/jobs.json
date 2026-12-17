@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-17T10:48:57.469Z",
+  "generatedAt": "2026-12-17T18:50:35.842Z",
   "windowDays": 2,
   "boardsRead": 7,
-  "postingsRead": 11,
+  "postingsRead": 13,
   "boardStatus": {
-    "Pico": "failed — HTTP 404",
     "Addepar": "failed — HTTP 404",
-    "Evolent": "0 returned",
-    "Brookfield": "0 returned",
-    "Red Hat": "0 returned",
+    "Pico": "failed — HTTP 404",
     "Cubic": "0 returned",
+    "Evolent": "0 returned",
     "METRO GSC": "1 returned",
+    "Brookfield": "0 returned",
+    "Red Hat": "2 returned",
     "Springer Nature": "0 returned",
     "Veradigm": "10 returned"
   },
@@ -29,6 +29,36 @@
       "warn": [
         "No experience line found — band unverified, confirm before applying",
         "Mentions a German language requirement"
+      ]
+    },
+    {
+      "company": "Red Hat",
+      "title": "Apprentice - Associate Software Engineer",
+      "location": "Pune - Tower 6",
+      "posted": "Posted 2 Days Ago",
+      "url": "https://redhat.wd5.myworkdayjobs.com/en-US/jobs/job/Pune---Tower-6/Apprentice---Associate-Software-Engineer_R-061139",
+      "source": "workday",
+      "verdict": "check",
+      "minYears": null,
+      "night": [],
+      "day": [],
+      "warn": [
+        "No experience line found — band unverified, confirm before applying"
+      ]
+    },
+    {
+      "company": "Red Hat",
+      "title": "Apprentice – Associate Data Scientist (AI & Data)",
+      "location": "Pune - Tower 6",
+      "posted": "Posted 2 Days Ago",
+      "url": "https://redhat.wd5.myworkdayjobs.com/en-US/jobs/job/Pune---Tower-6/Apprentice---Associate-Data-Scientist--AI---Data-_R-061138",
+      "source": "workday",
+      "verdict": "check",
+      "minYears": null,
+      "night": [],
+      "day": [],
+      "warn": [
+        "No experience line found — band unverified, confirm before applying"
       ]
     }
   ]
