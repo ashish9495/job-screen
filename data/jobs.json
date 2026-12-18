@@ -1,65 +1,18 @@
 {
-  "generatedAt": "2026-12-17T18:50:35.842Z",
+  "generatedAt": "2026-12-18T10:22:43.696Z",
   "windowDays": 2,
   "boardsRead": 7,
-  "postingsRead": 13,
+  "postingsRead": 10,
   "boardStatus": {
-    "Addepar": "failed — HTTP 404",
     "Pico": "failed — HTTP 404",
-    "Cubic": "0 returned",
+    "Addepar": "failed — HTTP 404",
     "Evolent": "0 returned",
-    "METRO GSC": "1 returned",
+    "Cubic": "0 returned",
+    "Red Hat": "0 returned",
     "Brookfield": "0 returned",
-    "Red Hat": "2 returned",
+    "METRO GSC": "0 returned",
     "Springer Nature": "0 returned",
     "Veradigm": "10 returned"
   },
-  "jobs": [
-    {
-      "company": "METRO GSC",
-      "title": "ATS & HR Systems Support Specialist",
-      "location": "Pune, Maharashtra, in",
-      "posted": "2026-12-15T09:11:51.636Z",
-      "url": "https://jobs.smartrecruiters.com/METROMAKRO/744000167110449",
-      "source": "smartrecruiters",
-      "verdict": "check",
-      "minYears": null,
-      "night": [],
-      "day": [],
-      "warn": [
-        "No experience line found — band unverified, confirm before applying",
-        "Mentions a German language requirement"
-      ]
-    },
-    {
-      "company": "Red Hat",
-      "title": "Apprentice - Associate Software Engineer",
-      "location": "Pune - Tower 6",
-      "posted": "Posted 2 Days Ago",
-      "url": "https://redhat.wd5.myworkdayjobs.com/en-US/jobs/job/Pune---Tower-6/Apprentice---Associate-Software-Engineer_R-061139",
-      "source": "workday",
-      "verdict": "check",
-      "minYears": null,
-      "night": [],
-      "day": [],
-      "warn": [
-        "No experience line found — band unverified, confirm before applying"
-      ]
-    },
-    {
-      "company": "Red Hat",
-      "title": "Apprentice – Associate Data Scientist (AI & Data)",
-      "location": "Pune - Tower 6",
-      "posted": "Posted 2 Days Ago",
-      "url": "https://redhat.wd5.myworkdayjobs.com/en-US/jobs/job/Pune---Tower-6/Apprentice---Associate-Data-Scientist--AI---Data-_R-061138",
-      "source": "workday",
-      "verdict": "check",
-      "minYears": null,
-      "night": [],
-      "day": [],
-      "warn": [
-        "No experience line found — band unverified, confirm before applying"
-      ]
-    }
-  ]
+  "jobs": []
 }
