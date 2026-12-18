@@ -1,18 +1,64 @@
 {
-  "generatedAt": "2026-12-18T10:22:43.696Z",
+  "generatedAt": "2026-12-18T18:39:22.536Z",
   "windowDays": 2,
   "boardsRead": 7,
-  "postingsRead": 10,
+  "postingsRead": 16,
   "boardStatus": {
     "Pico": "failed — HTTP 404",
     "Addepar": "failed — HTTP 404",
     "Evolent": "0 returned",
     "Cubic": "0 returned",
-    "Red Hat": "0 returned",
-    "Brookfield": "0 returned",
     "METRO GSC": "0 returned",
     "Springer Nature": "0 returned",
+    "Red Hat": "2 returned",
+    "Brookfield": "4 returned",
     "Veradigm": "10 returned"
   },
-  "jobs": []
+  "jobs": [
+    {
+      "company": "Brookfield",
+      "title": "Associate - Data Engineer - Data Warehouse Solutions",
+      "location": "Hyderabad, India",
+      "posted": null,
+      "url": "https://brookfield.wd5.myworkdayjobs.com/en-US/brookfield/job/Hyderabad-India/Associate---Data-Engineer---Data-Warehouse-Solutions_2026-522",
+      "source": "workday",
+      "verdict": "check",
+      "minYears": null,
+      "night": [],
+      "day": [],
+      "warn": [
+        "No experience line found — band unverified, confirm before applying"
+      ]
+    },
+    {
+      "company": "Brookfield",
+      "title": "Associate - Software Engineer Investment Systems and Integration (.Net Engineer)",
+      "location": "Hyderabad, India",
+      "posted": null,
+      "url": "https://brookfield.wd5.myworkdayjobs.com/en-US/brookfield/job/Hyderabad-India/Associate---Software-Engineer-Investment-Systems-and-Integration--Net-Engineer-_2026-533",
+      "source": "workday",
+      "verdict": "check",
+      "minYears": null,
+      "night": [],
+      "day": [],
+      "warn": [
+        "No experience line found — band unverified, confirm before applying"
+      ]
+    },
+    {
+      "company": "Brookfield",
+      "title": "Intern, Corporate Services",
+      "location": "Hyderabad, India",
+      "posted": null,
+      "url": "https://brookfield.wd5.myworkdayjobs.com/en-US/brookfield/job/Hyderabad-India/Intern--Corporate-Services_2026-566",
+      "source": "workday",
+      "verdict": "check",
+      "minYears": null,
+      "night": [],
+      "day": [],
+      "warn": [
+        "No experience line found — band unverified, confirm before applying"
+      ]
+    }
+  ]
 }
