@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-22T11:03:23.530Z",
+  "generatedAt": "2026-12-22T20:14:12.144Z",
   "windowDays": 2,
   "boardsRead": 7,
-  "postingsRead": 18,
+  "postingsRead": 11,
   "boardStatus": {
-    "Pico": "failed — HTTP 404",
     "Addepar": "failed — HTTP 404",
-    "Evolent": "0 returned",
+    "Pico": "failed — HTTP 404",
+    "Red Hat": "0 returned",
+    "Brookfield": "0 returned",
     "Cubic": "0 returned",
+    "Evolent": "0 returned",
     "METRO GSC": "1 returned",
-    "Brookfield": "4 returned",
-    "Red Hat": "2 returned",
     "Springer Nature": "0 returned",
-    "Veradigm": "11 returned"
+    "Veradigm": "10 returned"
   },
   "jobs": [
     {
@@ -36,66 +36,6 @@
       "location": "Pune, India",
       "posted": "Posted Yesterday",
       "url": "https://veradigm.wd12.myworkdayjobs.com/en-US/VR/job/Pune-India/Contractor_JR11321",
-      "source": "workday",
-      "verdict": "check",
-      "minYears": null,
-      "night": [],
-      "day": [],
-      "warn": [
-        "No experience line found — band unverified, confirm before applying"
-      ]
-    },
-    {
-      "company": "Brookfield",
-      "title": "Intern, Corporate Accounting",
-      "location": "Hyderabad, India",
-      "posted": null,
-      "url": "https://brookfield.wd5.myworkdayjobs.com/en-US/brookfield/job/Hyderabad-India/Intern--Corporate-Accounting_2026-587",
-      "source": "workday",
-      "verdict": "check",
-      "minYears": null,
-      "night": [],
-      "day": [],
-      "warn": [
-        "No experience line found — band unverified, confirm before applying"
-      ]
-    },
-    {
-      "company": "Brookfield",
-      "title": "Associate - Data Engineer - Data Warehouse Solutions",
-      "location": "Hyderabad, India",
-      "posted": null,
-      "url": "https://brookfield.wd5.myworkdayjobs.com/en-US/brookfield/job/Hyderabad-India/Associate---Data-Engineer---Data-Warehouse-Solutions_2026-522",
-      "source": "workday",
-      "verdict": "check",
-      "minYears": null,
-      "night": [],
-      "day": [],
-      "warn": [
-        "No experience line found — band unverified, confirm before applying"
-      ]
-    },
-    {
-      "company": "Brookfield",
-      "title": "Associate - Software Engineer Investment Systems and Integration (.Net Engineer)",
-      "location": "Hyderabad, India",
-      "posted": null,
-      "url": "https://brookfield.wd5.myworkdayjobs.com/en-US/brookfield/job/Hyderabad-India/Associate---Software-Engineer-Investment-Systems-and-Integration--Net-Engineer-_2026-533",
-      "source": "workday",
-      "verdict": "check",
-      "minYears": null,
-      "night": [],
-      "day": [],
-      "warn": [
-        "No experience line found — band unverified, confirm before applying"
-      ]
-    },
-    {
-      "company": "Brookfield",
-      "title": "Associate - QA Automation Test Engineer (Playwright, Selenium, Python)",
-      "location": "Hyderabad, India",
-      "posted": null,
-      "url": "https://brookfield.wd5.myworkdayjobs.com/en-US/brookfield/job/Hyderabad-India/Associate---QA-Automation-Test-Engineer--Playwright--Selenium--Python-_2026-516",
       "source": "workday",
       "verdict": "check",
       "minYears": null,
