@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-22T20:14:12.144Z",
+  "generatedAt": "2026-12-23T11:13:40.218Z",
   "windowDays": 2,
   "boardsRead": 7,
   "postingsRead": 11,
   "boardStatus": {
     "Addepar": "failed — HTTP 404",
     "Pico": "failed — HTTP 404",
-    "Red Hat": "0 returned",
     "Brookfield": "0 returned",
-    "Cubic": "0 returned",
     "Evolent": "0 returned",
+    "Red Hat": "0 returned",
+    "Cubic": "0 returned",
     "METRO GSC": "1 returned",
     "Springer Nature": "0 returned",
     "Veradigm": "10 returned"
@@ -34,7 +34,7 @@
       "company": "Veradigm",
       "title": "Contractor-Product Support Intern",
       "location": "Pune, India",
-      "posted": "Posted Yesterday",
+      "posted": "Posted 2 Days Ago",
       "url": "https://veradigm.wd12.myworkdayjobs.com/en-US/VR/job/Pune-India/Contractor_JR11321",
       "source": "workday",
       "verdict": "check",
