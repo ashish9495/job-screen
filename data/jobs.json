@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-26T10:50:17.523Z",
+  "generatedAt": "2026-12-26T18:38:37.143Z",
   "windowDays": 2,
   "boardsRead": 7,
   "postingsRead": 10,
   "boardStatus": {
-    "Pico": "failed — HTTP 404",
     "Addepar": "failed — HTTP 404",
+    "Pico": "failed — HTTP 404",
     "Cubic": "0 returned",
-    "Red Hat": "0 returned",
-    "Evolent": "0 returned",
-    "METRO GSC": "1 returned",
     "Brookfield": "0 returned",
+    "Red Hat": "0 returned",
+    "METRO GSC": "1 returned",
+    "Evolent": "0 returned",
     "Springer Nature": "0 returned",
     "Veradigm": "9 returned"
   },
