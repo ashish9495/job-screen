@@ -1,79 +1,18 @@
 {
-  "generatedAt": "2027-01-01T12:14:29.201Z",
+  "generatedAt": "2027-01-01T21:10:36.416Z",
   "windowDays": 2,
   "boardsRead": 7,
-  "postingsRead": 15,
+  "postingsRead": 9,
   "boardStatus": {
-    "Addepar": "failed — HTTP 404",
     "Pico": "failed — HTTP 404",
-    "Cubic": "0 returned",
-    "METRO GSC": "0 returned",
-    "Evolent": "0 returned",
+    "Addepar": "failed — HTTP 404",
+    "Brookfield": "0 returned",
     "Red Hat": "0 returned",
+    "Evolent": "0 returned",
+    "METRO GSC": "0 returned",
+    "Cubic": "0 returned",
     "Springer Nature": "0 returned",
-    "Brookfield": "6 returned",
     "Veradigm": "9 returned"
   },
-  "jobs": [
-    {
-      "company": "Brookfield",
-      "title": "Intern, Corporate Services",
-      "location": "Hyderabad, India",
-      "posted": null,
-      "url": "https://brookfield.wd5.myworkdayjobs.com/en-US/brookfield/job/Hyderabad-India/Intern--Corporate-Services_2026-566",
-      "source": "workday",
-      "verdict": "check",
-      "minYears": null,
-      "night": [],
-      "day": [],
-      "warn": [
-        "No experience line found — band unverified, confirm before applying"
-      ]
-    },
-    {
-      "company": "Brookfield",
-      "title": "Intern, Corporate Finance",
-      "location": "Hyderabad, India",
-      "posted": null,
-      "url": "https://brookfield.wd5.myworkdayjobs.com/en-US/brookfield/job/Hyderabad-India/Intern--Corporate-Finance_2026-580-2",
-      "source": "workday",
-      "verdict": "check",
-      "minYears": null,
-      "night": [],
-      "day": [],
-      "warn": [
-        "No experience line found — band unverified, confirm before applying"
-      ]
-    },
-    {
-      "company": "Brookfield",
-      "title": "Intern, Corporate Accounting",
-      "location": "Hyderabad, India",
-      "posted": null,
-      "url": "https://brookfield.wd5.myworkdayjobs.com/en-US/brookfield/job/Hyderabad-India/Intern--Corporate-Accounting_2026-587",
-      "source": "workday",
-      "verdict": "check",
-      "minYears": null,
-      "night": [],
-      "day": [],
-      "warn": [
-        "No experience line found — band unverified, confirm before applying"
-      ]
-    },
-    {
-      "company": "Brookfield",
-      "title": "Associate, Workday Integrations Developer",
-      "location": "Hyderabad, India",
-      "posted": null,
-      "url": "https://brookfield.wd5.myworkdayjobs.com/en-US/brookfield/job/Hyderabad-India/Associate--Workday-Integrations-Developer_2026-576-1",
-      "source": "workday",
-      "verdict": "check",
-      "minYears": null,
-      "night": [],
-      "day": [],
-      "warn": [
-        "No experience line found — band unverified, confirm before applying"
-      ]
-    }
-  ]
+  "jobs": []
 }
